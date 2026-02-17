@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "sistema continuo/1.0.0": {
+        "runtime": {
+          "sistema continuo.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "sistema continuo/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
